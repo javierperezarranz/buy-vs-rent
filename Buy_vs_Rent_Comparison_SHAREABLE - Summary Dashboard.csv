@@ -1,0 +1,60 @@
+,,,,
+,SUMMARY DASHBOARD,,,
+,"Separate incomes, office %, and stock portfolios per scenario.",,,
+,,,,
+,NET WORTH COMPARISON,,,
+,Year,"Renter Net Worth
+(Portfolio)","Buyer Total NW
+(Equity + Portfolio)",Rent Advantage
+,5,"$627,485","$801,418","($173,933)"
+,10,"$1,273,382","$2,087,098","($813,716)"
+,15,"$2,338,933","$4,148,593","($1,809,660)"
+,20,"$4,084,377","$7,442,257","($3,357,880)"
+,25,"$6,929,472","$12,694,190","($5,764,719)"
+,30,"$11,550,985","$21,061,094","($9,510,108)"
+,,,,
+,BUYER NET WORTH BREAKDOWN,,,
+,Year,"Home Equity
+(After Sell)","Stock Portfolio
+(After CG Tax)",
+,5,"$200,693","$600,725",
+,10,"$505,888","$1,581,210",
+,15,"$932,383","$3,216,210",
+,20,"$1,528,038","$5,914,219",
+,25,"$2,359,652","$10,334,538",
+,30,"$3,520,468","$17,540,626",
+,,,,
+,ANNUAL TAX SAVINGS COMPARISON,,,
+,Year,"Renter Office
+Savings (12%)","Buyer Total
+Tax Savings (25%)","Buyer Extra
+Benefit"
+,1,"$1,324","$3,141","$1,817"
+,5,"$1,548","$3,304","$1,756"
+,10,"$1,883","$3,588","$1,705"
+,15,"$2,290","$3,996","$1,706"
+,20,"$2,785","$4,581","$1,796"
+,25,"$3,387","$5,418","$2,031"
+,30,"$4,120","$6,617","$2,497"
+,,,,
+,KEY ASSUMPTIONS,,,
+,"Rent Income (Combined, Yr 1)","$200,000",,
+,"Buy Income (Combined, Yr 1)","$433,000",,
+,Renter Office %,12.00%,,
+,Buyer Office %,25.00%,,
+,Home Purchase Price,"$500,000",,
+,Mortgage Rate,5.88%,,
+,Monthly Mortgage P&I,"$2,854",,
+,Monthly Rent (Year 1),"$3,800",,
+,Stock Market Return,10.00%,,
+,Renter Initial Investment,"$240,000",,
+,Buyer Initial Investment,"$210,000",,
+,Home Appreciation,7.00%,,
+,Marginal Tax Rate,24.00%,,
+,Total Upfront (Buy),"$32,500",,
+,Car Monthly Payment,$418,,
+,Deductible Interest Fraction,100.00%,,
+,Annual Office Depreciation,"$2,564",,
+,,,,
+,✅ Stock market return set to 10% (historical S&P 500 avg).,,,
+,Change Assumptions!C8 to test other scenarios.,,,

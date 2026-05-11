@@ -1,0 +1,77 @@
+,,,
+,BUY vs. RENT — INPUT ASSUMPTIONS,,
+,Blue values = editable inputs. Yellow highlight = key scenario variables.,,
+,,,
+,GENERAL,,
+,Analysis Period (Years),30,
+,Annual Inflation,3.00%,"Car costs, insurance, tax brackets, HOA"
+,Annual Stock Market Return,10.00%,⬅ Applies to BOTH portfolios
+,Annual Rent Increase Rate,4.0%,Applied to rental housing costs
+,RENTING SCENARIO — INCOME & OFFICE,,
+,Partner 1 Annual Income (RENT),"$100,000",LLC / business income
+,Partner 2 Annual Income (RENT),"$100,000",LLC / business income
+,Home Office % of Rental (RENT),12.00%,12% — 2 rooms in rental
+,,,
+,RENTING SCENARIO — HOUSING & INVESTMENT,,
+,Monthly Rent,"$3,800","Starting rent, increases with inflation"
+,Renter's Insurance (Monthly),$30,
+,Initial Stock Investment (RENT),"$240,000",⬅ Renter's starting investment
+,,,
+,BUYING SCENARIO — INCOME & OFFICE,,
+,Partner 1 Annual Income (BUY),"$233,000",LLC / business income
+,Partner 2 Annual Income (BUY),"$200,000",LLC / business income
+,Home Office % of Home (BUY),25.00%,25% — 2 rooms in purchased home
+,,,
+,BUYING SCENARIO — HOME,,
+,Home Purchase Price,"$500,000",⬅ KEY VARIABLE — change to compare
+,Down Payment %,3.50%,3.5% FHA loan
+,Mortgage Interest Rate,5.88%,Current avg 770+ credit (Feb 2026)
+,Mortgage Term (Years),30,
+,Annual Home Appreciation,7.00%,⬅ KEY VARIABLE — change to test
+,Property Tax Rate (Annual),1.10%,Miami-Dade w/ homestead exemption
+,Homeowner's Insurance (Annual),"$2,500",Calculated: home price × insurance rate
+,Annual Maintenance (% of Value),1.00%,1% rule of thumb
+,"Closing Costs (Buy, % of Price)",3.00%,Paid upfront at purchase
+,Selling Costs (% of Sale Price),7.00%,Agent commission + fees at exit
+,HOA / Condo Fee (Monthly),$0,Set to 0 if none
+,,,
+,BUYING SCENARIO — STOCK INVESTMENT,,
+,Initial Stock Investment (BUY),"$210,000",⬅ Buyer's starting investment
+,,,
+,BUYING SCENARIO — CAR,,
+,Car Purchase Price,"$25,000","Low mid-end (Civic, Corolla, etc.)"
+,Car Down Payment,"$3,000",
+,Car Loan Rate,5.25%,Super-prime rate (Feb 2026)
+,Car Loan Term (Months),60,5-year financing
+,Car Insurance (Monthly),$350,"Full coverage, Miami avg"
+,Gas (Monthly),$150,
+,Car Maintenance (Monthly),$80,
+,Car Replacement Interval (Years),8,Buy new car every N years
+,,,
+,TAX PARAMETERS (MFJ),,
+,Federal Marginal Tax Rate,24.00%,24% bracket for ~$413k+ MFJ (2026)
+,Long-Term Capital Gains Tax Rate,15.00%,
+,"Standard Deduction (MFJ, 2026)","$32,200",Grows with inflation
+,SALT Deduction Cap,"$10,000",Federal statutory cap (TCJA)
+,Mortgage Interest Deduction Limit,"$750,000",Federal statutory limit on qualified debt
+,Building % of Home Value,80.00%,Remainder = land (for depreciation)
+,Home Office Depreciation (Years),39,IRS nonresidential straight-line
+,Depreciation Recapture Rate,25.00%,Taxed at 25% on sale
+,,,
+,,,
+,CALCULATED VALUES (derived from inputs above),,
+,Combined Income — RENT (Year 1),"$200,000",
+,Combined Income — BUY (Year 1),"$433,000",
+,Loan Amount,"$482,500",
+,Monthly Mortgage Payment (P&I),"$2,854",
+,Closing Costs ($),"$15,000",
+,Total Upfront (Down + Closing),"$32,500",
+,Car Loan Amount,"$22,000",
+,Monthly Car Payment,$418,
+,Annual Office Depreciation ($),"$2,564",
+,Deductible Interest Fraction,100.00%,
+,Homeowner's Insurance Rate (% of Value),0.5%,0.5% of home value (FL avg)
+,Upfront Mortgage Fee (% of Loan),15.0%,One-time payment in first year (e.g. FHA MIP)
+,Upfront Mortgage Fee ($),72375,
+,Annual Savings Rate,20.0%,20% of income invested each year
+,Effective Year 1 Investment,105125,"Initial investment after down pmt, closing, mortgage fee"
